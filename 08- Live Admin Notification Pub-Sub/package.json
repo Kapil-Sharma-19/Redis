@@ -1,0 +1,15 @@
+{
+    "name": "live-admin-notification-pub-sub",
+    "version": "1.0.0",
+    "private": true,
+    "description": "Live Admin Notification Pub-Sub",
+    "type": "module",
+    "scripts": {
+        "api": "node src/api.js",
+        "subscriber": "node src/subscriber.js"
+    },
+    "dependencies": {
+        "express": "^4.18.3",
+        "ioredis": "^5.4.1"
+    }
+}
